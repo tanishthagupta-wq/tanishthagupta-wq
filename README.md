@@ -30,8 +30,3 @@ Here is what I have been working on so far:
 </p>
 
 ---
-
-<h3 align="center">📈 My GitHub Stats</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tanishthagupta-wq&show_icons=true&theme=radical&hide=stars,issues" alt="Tannishtha's GitHub Stats" />
-</p>
