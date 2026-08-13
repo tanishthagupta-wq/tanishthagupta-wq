@@ -1,18 +1,8 @@
 <h1 align="center">Hi there, I'm Tannishtha! 👋</h1>
 
-<h3 align="center">A first-year Electronics & Telecommunication (EnTC) student at Symbiosis Institute of Technology.</h3>
+<h3 align="center">A second-year Electronics & Telecommunication (EnTC) student at Symbiosis Institute of Technology.</h3>
 
-<p align="center">I am completely new to the tech world, learning the basics, and very excited to explore!</p>
 
----
-
-### 🚀 A bit about me
-- 🔭 **I’m currently working on:** my first few tech projects and exploring the intersection of electronics and computer science.
-- 🌱 **I’m currently learning:** Python, basic data analysis, and digital circuits.
-- 👯 **I’m looking to collaborate on:** beginner-friendly projects that bridge hardware and software!
-- ⚡ **Fun fact:** I enjoy cracking tough physics and circuit equations just as much as writing code!
-
----
 
 ### 📂 My Projects
 Here is what I have been working on so far:
