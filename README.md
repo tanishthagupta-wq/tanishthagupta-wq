@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tanishthagupta-wq/tanishthagupta-wq/main/banner.svg" alt="Tannishtha // Lab — Sheet 01" width="100%" />
+  <img src="https://raw.githubusercontent.com/tanishthagupta-wq/tanishthagupta-wq/main/banner.svg?v=2" alt="Tannishtha // Lab — Sheet 01" width="100%" />
 </div>
 
 <br/>
@@ -16,9 +16,8 @@
     <td width="50%" valign="top">
       <code>02 // OFF-BENCH CRAFT</code>
       <br/><br/>
-      • <b>Design:</b> Campus visual identity &amp; installations (EDC Co-Head)<br/>
-      • <b>Studies:</b> Pencil-and-ink sketching &amp; spatial framing<br/>
-      • <b>Status:</b> Learning in public — <i>still writing the plot</i>
+      • <b>Design:</b> Campus visual identity (EDC Co-Head)<br/>
+      • <b>Note:</b> Work in progress — <i>still writing the plot</i>
     </td>
   </tr>
 </table>
